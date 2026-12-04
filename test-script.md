@@ -17,7 +17,7 @@
 - Chuẩn bị điện thoại hoặc trình duyệt ở kích thước điện thoại, đồng hồ và phiếu riêng của người điều phối. Kiểm tra các link và chức năng trước phiên; không đưa ghi chú điều phối cho tester xem.
 - Trước mỗi option, mở lại trang với dữ liệu ban đầu. Riêng C, chỉ tải trang khi trao thiết bị cho người thử vì phân tích tự bắt đầu khi mở ghi chú. Không để họ bỏ lỡ trạng thái đang chạy.
 - Không giới thiệu trước A là thủ công, B gọi AI, C tự động; không mô tả điểm mạnh của phương án nào. Gọi trung lập là A, B, C.
-- Với bộ Hiếu: [A](prototypes/hieu/a.html), [B](prototypes/hieu/b.html), [C](prototypes/hieu/c.html). Khi mở từ GitHub, link tệp HTML hiển thị mã nguồn; cần link hosting tĩnh để thử qua Internet hoặc mở tệp trên thiết bị đã chuẩn bị.
+- Với bộ Hiếu: [A](prototypes/hieu/a.html), [B](prototypes/hieu/b.html), [C](prototypes/hieu/c.html). Các link chạy trực tiếp trên điện thoại được ghi trong prototype-link.md; link tệp HTML trên GitHub chỉ hiển thị mã nguồn.
 
 ## 2. Lời dẫn đọc cho người thử — 0 đến 2 phút
 
@@ -101,6 +101,7 @@ Ghi ngày, thiết bị, bộ prototype/phiên bản dùng, thứ tự thực t�
 Sau đó tách rõ Observed, Interpreted, Decided và Still Unproven. Next Change chung chỉ được chốt sau khi đối chiếu hai phiên trong [group-feedback-synthesis.md](group-feedback-synthesis.md); không chọn sẵn theo kịch bản này.
 
 Cả hai phiên dùng cùng bộ prototype. Việc đổi thứ tự giảm một phần ảnh hưởng làm quen nhưng không loại bỏ hoàn toàn; hai phiên không tạo cơ sở kết luận thống kê.
+
 
 
 

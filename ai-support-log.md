@@ -13,3 +13,5 @@ Hiếu đã đưa ra các yêu cầu điều chỉnh trên trong quá trình là
 
 Hiếu cung cấp thông tin phân công: Hiếu phụ trách prototype 1 và 2, Minh phụ trách prototype 3; cả hai cùng tham gia điều phối. Codex cập nhật báo cáo theo lời kể, chưa có xác nhận riêng của Minh.
 
+Hiếu yêu cầu Codex hỗ trợ soạn phần đóng góp của mình từ thông tin đã cung cấp và xuất bản bộ prototype; Hiếu cần tự rà soát, xác nhận trước khi nộp.
+

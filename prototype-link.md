@@ -1,12 +1,12 @@
-# Đường dẫn prototype
+# Đường dẫn prototype BYDnote
 
-| Bộ prototype chung | Trải nghiệm trên điện thoại |
+Bộ ba prototype đã được xuất bản công khai để người thử và giảng viên mở trên điện thoại:
+
+| Phương án | Link trải nghiệm |
 | --- | --- |
-| A | [Mở phiên bản A](prototypes/hieu/a.html) |
-| B | [Mở phiên bản B](prototypes/hieu/b.html) |
-| C | [Mở phiên bản C](prototypes/hieu/c.html) |
+| A — Người dùng tự tạo việc | [Mở phương án A](https://bydnote-lab19-hieu.company-hieu-3822.chatgpt.site/a.html) |
+| B — AI theo yêu cầu | [Mở phương án B](https://bydnote-lab19-hieu.company-hieu-3822.chatgpt.site/b.html) |
+| C — AI chủ động đề xuất | [Mở phương án C](https://bydnote-lab19-hieu.company-hieu-3822.chatgpt.site/c.html) |
 
-Mở các tệp HTML trên thiết bị bằng trình duyệt, hoặc xuất bản toàn bộ thư mục `prototypes/hieu/` lên hosting tĩnh để có link chạy trực tiếp. Link GitHub tới tệp HTML chỉ hiển thị mã nguồn.
-
-
+[Trang chọn ba phương án](https://bydnote-lab19-hieu.company-hieu-3822.chatgpt.site/). Prototype dùng dữ liệu và đầu ra AI mô phỏng; không gửi nhắc việc hoặc tạo lịch thật. Nguồn HTML có tại `prototypes/hieu/`.
 

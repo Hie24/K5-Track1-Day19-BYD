@@ -22,7 +22,7 @@ Cả ba dùng chung người dùng, tình huống, nhiệm vụ và dữ liệu 
 
 ## 4. Đóng góp của từng thành viên
 
-- **Nguyễn Đức Hiếu — 2A202603772:** Theo thông tin Hiếu cung cấp, phụ trách prototype 1 và 2 và cùng tham gia điều phối kiểm thử. Hiếu cần tự bổ sung và xác nhận đóng góp thực tế vào bảng Human–AI và hỗ trợ đồng đội.
+- **Nguyễn Đức Hiếu — 2A202603772:** Tôi phụ trách prototype 1 và 2, sử dụng Codex hỗ trợ xây dựng và điều chỉnh giao diện, thời hạn, nhắc việc và các thao tác kiểm soát. Tôi làm việc với Codex để xây dựng bảng Human–AI và kịch bản kiểm thử, đưa ra các yêu cầu chỉnh sửa, cùng Minh tham gia điều phối thử nghiệm và cung cấp phản hồi tổng hợp. Tôi cần tự rà soát phần này trước khi nộp.
 - **Vũ Đức Minh — 2A202603673:** Theo thông tin Hiếu cung cấp, phụ trách prototype 3 và cùng tham gia điều phối kiểm thử. Minh cần tự bổ sung và xác nhận đóng góp thực tế vào bảng Human–AI và hỗ trợ đồng đội.
 
 ## 5. Dữ liệu kiểm thử và bài học
@@ -32,6 +32,7 @@ Nhóm báo đã kiểm thử với hai người học; cả hai chọn C. Theo n
 ## 6. AI Support Log
 
 Hiếu dùng Codex hỗ trợ đọc tài liệu, soạn thiết kế, dựng prototype, kịch bản và tổng hợp. Hiếu yêu cầu thay đổi giao diện, thêm chọn ngày giờ/nhắc việc, phân biệt B/C và giảm nút; các điều chỉnh được ghi trong [AI Support Log](ai-support-log.md). Chưa có thông tin về việc Minh dùng AI hoặc tự sửa phần nào.
+
 
 
 
