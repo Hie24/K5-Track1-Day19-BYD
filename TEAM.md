@@ -8,5 +8,7 @@
 | Nguyễn Đức Hiếu | 2A202603772 |
 | Vũ Đức Minh | 2A202603673 |
 
-Mỗi thành viên xây dựng một bộ ba prototype A/B/C và điều phối một phiên kiểm thử trọn bộ với người mình đã phỏng vấn ở Lab 17.
+Nhóm dùng chung bộ prototype A/B/C. Theo thông tin Hiếu cung cấp, Hiếu phụ trách prototype 1 và 2, Minh phụ trách prototype 3; cả hai cùng tham gia điều phối kiểm thử.
+
+
 

@@ -1,11 +1,12 @@
 # Đường dẫn prototype
 
-**Trạng thái:** Chưa xây dựng hoặc công bố; các ô dưới đây sẽ được cập nhật bằng link thực tế sau khi hoàn thành.
+| Bộ prototype chung | Trải nghiệm trên điện thoại |
+| --- | --- |
+| A | [Mở phiên bản A](prototypes/hieu/a.html) |
+| B | [Mở phiên bản B](prototypes/hieu/b.html) |
+| C | [Mở phiên bản C](prototypes/hieu/c.html) |
 
-| Bộ | Option A | Option B | Option C |
-| --- | --- | --- | --- |
-| Nguyễn Đức Hiếu — 2A202603772 | Chưa có | Chưa có | Chưa có |
-| Vũ Đức Minh — 2A202603673 | Chưa có | Chưa có | Chưa có |
+Mở các tệp HTML trên thiết bị bằng trình duyệt, hoặc xuất bản toàn bộ thư mục `prototypes/hieu/` lên hosting tĩnh để có link chạy trực tiếp. Link GitHub tới tệp HTML chỉ hiển thị mã nguồn.
 
-Mỗi bộ dùng dữ liệu và hợp đồng so sánh trong [bản thiết kế](three-option-design-sheet.md). Trước khi nộp, kiểm tra quyền truy cập, luồng tự thao tác và reset của cả sáu prototype.
+
 
